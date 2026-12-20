@@ -63,3 +63,9 @@
 - Phase order: lo-fi wireframes → sign-off → UI (visual direction).
 - Lo-fi wireframes v1 (2026-12-20): https://claude.ai/artifact/U8wTKhYz3kcv1TRJfcFv2W — Home (desktop + mobile), Industry template, Work index, Project detail, Materials, Corporate gifting, Quote/RFQ. Grayscale, annotated; [BRACKETS] = facts still needed (MOQ, lead times, tolerances, response time, address).
 - Reference repos kept (2026-12-20): React Bits (github.com/DavidHDev/react-bits) — motion components for the UI phase, 1–2 islands max for LCP budget; Unsloth (github.com/unslothai/unsloth) — LLM fine-tuning, purpose TBD, not part of the static site.
+
+## PIVOT — v2 (2026-12-20) — supersedes "B2B-only / Stop D2C"
+- Site = design-led e-commerce store. Consumers buy only what is shown; options limited to size, colour, variant. No custom consumer requests.
+- Sections: Store (Home, Shop/category, Product configurator, Cart), Industrial (inquiry, no cart), Corporate gifting (catalogue + MOQ, bulk via inquiry), Inquiry, About, Contact.
+- Wireframes v2 replace v1 on the same canvas (v1 is in the canvas's version history).
+- Consequence: "static Astro + Netlify" no longer fits a store with cart/checkout/payments → stack decision reopened (default recommendation: keep Shopify, new theme; preserves existing product URLs, so the 301 migration plan is largely moot).
