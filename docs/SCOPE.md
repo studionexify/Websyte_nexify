@@ -60,3 +60,5 @@
 
 ## Design decisions (round 3)
 - Pending: new visual direction.
+- Phase order: lo-fi wireframes → sign-off → UI (visual direction).
+- Lo-fi wireframes v1 (2026-12-20): https://claude.ai/artifact/U8wTKhYz3kcv1TRJfcFv2W — Home (desktop + mobile), Industry template, Work index, Project detail, Materials, Corporate gifting, Quote/RFQ. Grayscale, annotated; [BRACKETS] = facts still needed (MOQ, lead times, tolerances, response time, address).
