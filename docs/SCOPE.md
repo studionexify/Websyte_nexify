@@ -62,3 +62,4 @@
 - Pending: new visual direction.
 - Phase order: lo-fi wireframes → sign-off → UI (visual direction).
 - Lo-fi wireframes v1 (2026-12-20): https://claude.ai/artifact/U8wTKhYz3kcv1TRJfcFv2W — Home (desktop + mobile), Industry template, Work index, Project detail, Materials, Corporate gifting, Quote/RFQ. Grayscale, annotated; [BRACKETS] = facts still needed (MOQ, lead times, tolerances, response time, address).
+- Reference repos kept (2026-12-20): React Bits (github.com/DavidHDev/react-bits) — motion components for the UI phase, 1–2 islands max for LCP budget; Unsloth (github.com/unslothai/unsloth) — LLM fine-tuning, purpose TBD, not part of the static site.
