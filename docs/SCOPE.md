@@ -87,3 +87,10 @@
 - **Drops:** monthly, numbered. Needs: drop entity (number, name, open time, edition size), pre-launch / live / sold-out states, notify list (email + WhatsApp opt-in), archive of past drops.
 - **Live printer status:** confirmed. Needs: printer → server feed (job name, object N°, colour, layer x/y, % done), a "printing / idle / offline" state, and a manual override so a dead printer never shows stale data. Integration depends on printer brand/firmware (open question).
 - **Account (added):** OTP sign-in (no passwords); order tracking uses the same printer feed (queued → on the bed % → finishing → shipped); ledger with "Build again"; saved builds; per-drop + per-channel alerts; addresses + GSTIN.
+
+## UI v1 (2026-12-20)
+- Wireframes signed off; UI v1 on the canvas's "UI" page: https://claude.ai/artifact/U8wTKhYz3kcv1TRJfcFv2W — 12 boards (Home desktop + mobile, Objects, Product, Bag, Drop, Engineering, Editions, Inquiry, Studio, Visit, Account).
+- System: ground #f4f3f0, ink #121212, one accent (ultramarine #2b3cff, swappable on the canvas); product colours only on products (Chalk NX-01, Sage NX-02, Terracotta NX-03, Slate NX-04, Graphite NX-06); Engineering is the one dark page.
+- Type: Archivo Expanded 800 (display), Instrument Sans (text), JetBrains Mono (live data only).
+- Drawings stand in for photography; launch needs a consistent shoot (object centred on a flat ground).
+- Still needed: logo/brand assets, address/phone/email/handle, build envelope, edition MOQs and prices, whether size/colour changes price.
