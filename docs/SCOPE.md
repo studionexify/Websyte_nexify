@@ -82,3 +82,7 @@
   - Gifting = numbered Editions with an inquiry tray; Inquiry = sentence form.
 - **Wireframes v3:** https://claude.ai/artifact/U8wTKhYz3kcv1TRJfcFv2W (10 boards).
 - **Needs from studio:** real drop cadence, whether printer status can feed the live log, tolerances / build envelope, address, prices per variant.
+
+### Confirmed 2026-12-20
+- **Drops:** monthly, numbered. Needs: drop entity (number, name, open time, edition size), pre-launch / live / sold-out states, notify list (email + WhatsApp opt-in), archive of past drops.
+- **Live printer status:** confirmed. Needs: printer → server feed (job name, object N°, colour, layer x/y, % done), a "printing / idle / offline" state, and a manual override so a dead printer never shows stale data. Integration depends on printer brand/firmware (open question).
