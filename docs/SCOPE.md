@@ -69,3 +69,16 @@
 - Sections: Store (Home, Shop/category, Product configurator, Cart), Industrial (inquiry, no cart), Corporate gifting (catalogue + MOQ, bulk via inquiry), Inquiry, About, Contact.
 - Wireframes v2 replace v1 on the same canvas (v1 is in the canvas's version history).
 - Consequence: "static Astro + Netlify" no longer fits a store with cart/checkout/payments → stack decision reopened (default recommendation: keep Shopify, new theme; preserves existing product URLs, so the 301 migration plan is largely moot).
+
+## DECISION — custom build + v3 boutique direction (2026-12-20)
+
+- **Stack:** custom build (not Shopify). Must build: product/variant catalogue (size · colour · variant), bag, checkout, Razorpay/UPI, GST invoices, stock, order admin, inquiry form with file upload.
+- **v2 rejected** as generic template layout. **v3 direction:** "catalogue of objects + studio workshop".
+  - Every product has a number (N°014); hero is a build plate, not a banner.
+  - Catalogue = typographic Index (museum register), gallery as alternate view.
+  - Product page = "build sheet": size / colour / variant as spec rows, live "Your build" ticket.
+  - Repeat-visit hooks: live "On the bed now" print log, numbered Drops with countdown, Colour of the month, studio journal.
+  - Engineering desk is the one dark page (blueprint grid, case files, datasheet).
+  - Gifting = numbered Editions with an inquiry tray; Inquiry = sentence form.
+- **Wireframes v3:** https://claude.ai/artifact/U8wTKhYz3kcv1TRJfcFv2W (10 boards).
+- **Needs from studio:** real drop cadence, whether printer status can feed the live log, tolerances / build envelope, address, prices per variant.
